@@ -1,4 +1,4 @@
-Spatial Webcam · private evaluation
+Spatial Webcam · third-party notices
 The app contains the YuNet face detector, converted from the March 2023
 ONNX graph to embedded C weights and a fixed 320 x 256 inference path.
 Original file face_detection_yunet_2023mar.onnx
