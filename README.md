@@ -8,7 +8,7 @@ Using facial landmarks, Spatial Webcam estimates your head orientation in real t
 
 Lightweight, portable and processed entirely on your computer.
 
-**[Download Spatial Webcam v0.3.1 (Windows x64 ZIP)](https://github.com/contraplays/Spatial-Webcam/releases/download/v0.3.1/Spatial-Webcam-v0.3.1-Portable.zip)** · [All Releases](https://github.com/contraplays/Spatial-Webcam/releases) · [Support on Patreon](https://www.patreon.com/cw/u4449480/shop)
+**[Download Spatial Webcam v0.3.2 (Windows x64 ZIP)](https://github.com/contraplays/Spatial-Webcam/releases/download/v0.3.2/Spatial-Webcam-v0.3.2-Portable.zip)** · [All Releases](https://github.com/contraplays/Spatial-Webcam/releases) · [Support on Patreon](https://www.patreon.com/cw/u4449480/shop)
 
 ---
 
@@ -58,7 +58,7 @@ One webcam provides motion tracking for both experiences. For this setup, enable
 1. Download and extract Spatial Webcam.
 2. Launch `SpatialWebcam.exe`.
 3. Select your webcam and click **Start camera**.
-4. Face the center of your monitor and select **Set center**.
+4. When the banner appears in the camera preview, face your screen and press **C** or select **Set center**. Do this once per camera session to start sending tracking data.
 5. Choose which tracking axes to transmit.
 6. Enable your preferred UDP output.
 
